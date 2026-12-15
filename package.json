@@ -1,0 +1,10 @@
+{
+  "name": "roar-arena",
+  "version": "1.0.1",
+  "private": true,
+  "description": "A small real-time multiplayer physics arena game",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "socket.io": "^4.8.1" }
+}
